@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base App Colors -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="dialog_button_text_snow">#FFFFFFFF</color> <!-- As per last file content -->
+
+    <!-- New Theme Colors based on images -->
+    <color name="app_background_dark">#FF0A0F1A</color> <!-- Very dark blue/black for overall background -->
+    <color name="app_bar_dark">#FF101A2B</color> <!-- Slightly lighter for AppBar -->
+    <color name="fab_purple">#FF7B2CBF</color> <!-- Vibrant purple for FAB -->
+
+    <!-- Task Item Colors (Refined from new image) -->
+    <color name="task_item_background_blue">#FF102A43</color> <!-- Darker, desaturated blue for task item card -->
+    <color name="task_item_title_text_white">#FFFFFFFF</color> <!-- White for task title -->
+    
+    <color name="task_item_muted_detail_text">#FF7A9E9F</color> <!-- Muted grayish-teal for "Category:" label -->
+    <color name="task_item_highlighted_detail_text">#FF80DEEA</color> <!-- Bright cyan for "HIGH" (Priority Value) -->
+
+    <!-- New Specific Colors from User Request -->
+    <color name="task_item_priority_label_peach">#FFFFDAB9</color> <!-- PeachPuff for "Priority:" label -->
+    <color name="task_item_category_value_deepskyblue">#FF00BFFF</color> <!-- DeepSkyBlue for Category Value -->
+    <color name="task_item_datetimes_powderblue">#FFB0E0E6</color> <!-- PowderBlue for "Due: Start: End:" text -->
+
+    <!-- Form Element Colors (Image 1 inspiration for AddTaskActivity) -->
+    <color name="form_input_background_dark_blue">#FF101A2B</color> <!-- Dark blue for EditText background -->
+    <color name="form_input_border_light_blue">#FF3A506B</color> <!-- Optional: for EditText border -->
+    <color name="form_label_text_light_gray">#FFD0D0D0</color> <!-- Light gray for form labels -->
+    <color name="button_hotpink_background">#FFFF69B4</color> <!-- HotPink for specified buttons -->
+
+    <!-- Greeting Text Colors -->
+    <color name="greeting_text_cyan">#00D0FF</color> <!-- Bright cyan for greeting (legacy, can be removed if not used elsewhere) -->
+    <!-- New 5-color gradient -->
+    <color name="greeting_gradient_c1">#6CD7F7</color> <!-- Light Cyan Blue -->
+    <color name="greeting_gradient_c2">#C86CF7</color> <!-- Violet -->
+    <color name="greeting_gradient_c3">#F76CCF</color> <!-- Pink -->
+    <color name="greeting_gradient_c4">#F78C6C</color> <!-- Orange -->
+    <color name="greeting_gradient_c5">#F7E46C</color> <!-- Yellow -->
+
+    <!-- General Text Colors -->
+    <color name="text_color_primary_dark_theme">#FFFFFFFF</color>
+    <color name="text_color_secondary_dark_theme">#FFB0B8C4</color> 
+
+</resources>

@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/task_item_background"
+    android:layout_marginStart="16dp"
+    android:layout_marginEnd="16dp"
+    android:layout_marginTop="8dp"
+    android:layout_marginBottom="8dp"
+    android:padding="16dp">
+
+    <TextView
+        android:id="@+id/textview_task_title"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:textColor="@color/task_item_title_text_white"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintEnd_toStartOf="@+id/checkbox_task_completed"
+        android:layout_marginEnd="8dp"
+        tools:text="Sleep" />
+
+    <TextView
+        android:id="@+id/textview_task_datetimes"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:textColor="@color/task_item_datetimes_powderblue"
+        android:textSize="14sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/textview_task_title"
+        app:layout_constraintEnd_toStartOf="@+id/checkbox_task_completed"
+        android:layout_marginEnd="8dp"
+        tools:text="Due: Sep 10, 2025 Start: 02:57 AM End: 02:58 AM" />
+
+    <!-- Priority Label - UPDATED to built-in cursive font -->
+    <TextView
+        android:id="@+id/textview_task_priority_label"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:text="@string/priority_label"
+        android:textColor="@color/task_item_priority_label_peach"
+        android:fontFamily="cursive"
+        android:textSize="14sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/textview_task_datetimes"
+        tools:text="Priority: " />
+
+    <!-- Priority Value -->
+    <TextView
+        android:id="@+id/textview_task_priority_value"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="@color/task_item_highlighted_detail_text"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        app:layout_constraintStart_toEndOf="@id/textview_task_priority_label"
+        app:layout_constraintBaseline_toBaselineOf="@id/textview_task_priority_label"
+        tools:text="HIGH" />
+
+    <!-- Category Label -->
+    <TextView
+        android:id="@+id/textview_task_category_label"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="8dp"
+        android:text="@string/category_label"
+        android:textColor="@color/task_item_muted_detail_text"
+        android:textSize="14sp"
+        app:layout_constraintStart_toEndOf="@id/textview_task_priority_value"
+        app:layout_constraintBaseline_toBaselineOf="@id/textview_task_priority_label"
+        tools:text="Category: " />
+
+    <!-- Category Value -->
+    <TextView
+        android:id="@+id/textview_task_category_value"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="@color/task_item_category_value_deepskyblue"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        app:layout_constraintStart_toEndOf="@id/textview_task_category_label"
+        app:layout_constraintBaseline_toBaselineOf="@id/textview_task_category_label"
+        tools:text="School" />
+
+    <CheckBox
+        android:id="@+id/checkbox_task_completed"
+        android:layout_width="wrap_content"
+        android:layout_height="0dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="@id/textview_task_priority_label"
+        android:buttonTint="@color/task_item_title_text_white" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

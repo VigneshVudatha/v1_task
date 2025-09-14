@@ -1,0 +1,227 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/app_background_dark"
+    tools:context=".AddTaskActivity">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp">
+
+        <!-- Task Title -->
+        <TextView
+            android:id="@+id/label_task_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/label_task_title"
+            android:textColor="@color/form_label_text_light_gray"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <EditText
+            android:id="@+id/edittext_task_title"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:hint="@string/hint_task_title"
+            android:inputType="textCapSentences"
+            android:background="@drawable/form_field_dark_background"
+            android:textColor="@color/text_color_primary_dark_theme"
+            android:textColorHint="@color/text_color_secondary_dark_theme"
+            android:padding="12dp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/label_task_title"
+            android:layout_marginTop="4dp"/>
+
+        <!-- Description -->
+        <TextView
+            android:id="@+id/label_task_description"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/label_task_description"
+            android:textColor="@color/form_label_text_light_gray"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/edittext_task_title"
+            android:layout_marginTop="16dp"/>
+
+        <EditText
+            android:id="@+id/edittext_task_description"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:hint="@string/hint_task_description"
+            android:inputType="textMultiLine|textCapSentences"
+            android:minLines="3"
+            android:gravity="top"
+            android:background="@drawable/form_field_dark_background"
+            android:textColor="@color/text_color_primary_dark_theme"
+            android:textColorHint="@color/text_color_secondary_dark_theme"
+            android:padding="12dp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/label_task_description"
+            android:layout_marginTop="4dp"/>
+
+        <!-- Start Date -->
+        <TextView
+            android:id="@+id/label_start_date"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/label_start_date"
+            android:textColor="@color/form_label_text_light_gray"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/edittext_task_description"
+            android:layout_marginTop="16dp"/>
+
+        <Button
+            android:id="@+id/button_start_date"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/button_select_start_date"
+            app:backgroundTint="@color/button_hotpink_background"
+            android:textColor="@color/white"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/label_start_date"
+            android:layout_marginTop="4dp"/>
+
+        <TextView
+            android:id="@+id/textview_selected_start_date"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            tools:text="Jan 1, 2024"
+            android:textColor="@color/text_color_secondary_dark_theme"
+            app:layout_constraintStart_toEndOf="@id/button_start_date"
+            app:layout_constraintBottom_toBottomOf="@id/button_start_date"
+            app:layout_constraintTop_toTopOf="@id/button_start_date"
+            android:layout_marginStart="8dp"/>
+
+        <!-- Start Time -->
+        <TextView
+            android:id="@+id/label_start_time"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/label_start_time"
+            android:textColor="@color/form_label_text_light_gray"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/button_start_date"
+            android:layout_marginTop="16dp"/>
+
+        <Button
+            android:id="@+id/button_start_time"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/button_select_start_time"
+            app:backgroundTint="@color/button_hotpink_background"
+            android:textColor="@color/white"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/label_start_time"
+            android:layout_marginTop="4dp"/>
+
+        <TextView
+            android:id="@+id/textview_selected_start_time"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            tools:text="10:00 AM"
+            android:textColor="@color/text_color_secondary_dark_theme"
+            app:layout_constraintStart_toEndOf="@id/button_start_time"
+            app:layout_constraintBottom_toBottomOf="@id/button_start_time"
+            app:layout_constraintTop_toTopOf="@id/button_start_time"
+            android:layout_marginStart="8dp"/>
+
+        <!-- End Time -->
+        <TextView
+            android:id="@+id/label_end_time"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/label_end_time"
+            android:textColor="@color/form_label_text_light_gray"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/button_start_time"
+            android:layout_marginTop="16dp"/>
+
+        <Button
+            android:id="@+id/button_end_time"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/button_select_end_time"
+            app:backgroundTint="@color/button_hotpink_background"
+            android:textColor="@color/white"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/label_end_time"
+            android:layout_marginTop="4dp"/>
+
+        <TextView
+            android:id="@+id/textview_selected_end_time"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            tools:text="11:00 AM"
+            android:textColor="@color/text_color_secondary_dark_theme"
+            app:layout_constraintStart_toEndOf="@id/button_end_time"
+            app:layout_constraintBottom_toBottomOf="@id/button_end_time"
+            app:layout_constraintTop_toTopOf="@id/button_end_time"
+            android:layout_marginStart="8dp"/>
+
+        <!-- Priority -->
+        <TextView
+            android:id="@+id/label_priority"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/label_priority"
+            android:textColor="@color/form_label_text_light_gray"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/button_end_time"
+            android:layout_marginTop="16dp"/>
+
+        <Spinner
+            android:id="@+id/spinner_priority"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:background="@drawable/form_field_dark_background"
+            android:padding="12dp"
+            android:minHeight="48dp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/label_priority"
+            android:layout_marginTop="4dp"/>
+
+        <!-- Category -->
+        <TextView
+            android:id="@+id/label_category"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/label_category"
+            android:textColor="@color/form_label_text_light_gray"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/spinner_priority"
+            android:layout_marginTop="16dp"/>
+
+        <Spinner
+            android:id="@+id/spinner_category"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:background="@drawable/form_field_dark_background"
+            android:padding="12dp"
+            android:minHeight="48dp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/label_category"
+            android:layout_marginTop="4dp"/>
+
+        <!-- Save Button -->
+        <Button
+            android:id="@+id/button_save_task"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="36dp"
+            android:text="@string/button_save_task"
+            android:textColor="@color/white"
+            app:backgroundTint="@color/button_hotpink_background"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/spinner_category" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</ScrollView>

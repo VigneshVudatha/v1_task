@@ -1,0 +1,65 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme for night mode. -->
+    <style name="Base.Theme.TaskRemindeer" parent="Theme.Material3.Dark.NoActionBar">
+        <!-- Primary brand color. -->
+        <item name="colorPrimary">@color/app_bar_dark</item>
+        <item name="colorOnPrimary">@color/text_color_primary_dark_theme</item>
+        <!-- Status bar color. -->
+        <item name="android:statusBarColor" tools:targetApi="l">?attr/colorPrimary</item>
+
+        <!-- Window background -->
+        <item name="android:windowBackground">@color/app_background_dark</item>
+
+        <!-- Surface colors (e.g., for Cards, Dialogs if not overridden) -->
+        <item name="colorSurface">@color/app_background_dark</item>
+        <item name="colorOnSurface">@color/text_color_primary_dark_theme</item> <!-- General text on dialog surface -->
+
+        <!-- Default Text Colors -->
+        <item name="android:textColorPrimary">@color/text_color_primary_dark_theme</item>
+        <item name="android:textColorSecondary">@color/text_color_secondary_dark_theme</item>
+        <item name="android:textColorHint">@color/text_color_secondary_dark_theme</item>
+
+        <!-- Floating Action Button Style -->
+        <item name="floatingActionButtonStyle">@style/Widget.App.FloatingActionButton</item>
+
+        <!-- Add this for custom dialog styling -->
+        <item name="materialAlertDialogTheme">@style/AppMaterialAlertDialogTheme</item>
+    </style>
+
+    <!-- Define the custom Material Alert Dialog Theme -->
+    <style name="AppMaterialAlertDialogTheme" parent="ThemeOverlay.Material3.MaterialAlertDialog">
+        <!-- colorPrimary removed as it's better to set button text colors directly -->
+        <!-- For dialog text other than buttons -->
+        <item name="colorOnSurface">@color/text_color_primary_dark_theme</item> <!-- Ensuring other dialog text is visible -->
+
+        <!-- More specific button styling -->
+        <item name="buttonBarPositiveButtonStyle">@style/AppDialogButton.Positive</item>
+        <item name="buttonBarNegativeButtonStyle">@style/AppDialogButton.Negative</item>
+        <item name="buttonBarNeutralButtonStyle">@style/AppDialogButton.Neutral</item>
+    </style>
+
+    <style name="AppDialogButton.Positive" parent="Widget.Material3.Button.TextButton.Dialog">
+        <item name="android:textColor">@color/dialog_button_text_snow</item> <!-- Changed to snow -->
+        <item name="android:textAllCaps">true</item>
+    </style>
+
+    <style name="AppDialogButton.Negative" parent="Widget.Material3.Button.TextButton.Dialog">
+        <item name="android:textColor">@color/dialog_button_text_snow</item> <!-- Changed to snow -->
+        <item name="android:textAllCaps">true</item>
+    </style>
+
+    <style name="AppDialogButton.Neutral" parent="Widget.Material3.Button.TextButton.Dialog">
+        <item name="android:textColor">@color/dialog_button_text_snow</item> <!-- Changed to snow -->
+        <item name="android:textAllCaps">true</item>
+    </style>
+
+    <!-- Make sure your app theme inherits from this Base -->
+    <style name="Theme.TaskRemindeer" parent="Base.Theme.TaskRemindeer" />
+
+    <!-- FAB Style -->
+    <style name="Widget.App.FloatingActionButton" parent="Widget.Material3.FloatingActionButton.Primary">
+        <item name="backgroundTint">@color/fab_purple</item>
+        <item name="tint">@color/white</item>
+        <item name="ensureMinTouchTargetSize">true</item>
+    </style>
+</resources>
